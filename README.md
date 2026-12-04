@@ -1,5 +1,7 @@
 # 2026-12-04-prelude
 
+https://openeurollm.eu/prelude
+
 https://huggingface.co/mradermacher/prelude-base-GGUF
 
 https://github.com/OpenEuroLLM
