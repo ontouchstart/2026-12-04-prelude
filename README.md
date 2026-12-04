@@ -6,6 +6,8 @@ https://github.com/OpenEuroLLM
 
 https://github.com/OpenEuroLLM/training-data-collection
 
+https://github.com/OpenEuroLLM/training-data-collection/tree/main/baby
+
 ## First try:
 
 ```
