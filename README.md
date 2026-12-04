@@ -42,7 +42,7 @@ available commands:
 
 ```
 
-![ALP/README](ALP)
+[ALP/README](ALP)
 
 > /read ALP/README.md
 Loaded text from 'ALP/README.md'
