@@ -1,16 +1,10 @@
 # 2026-12-04-prelude
 
-https://news.ycombinator.com/item?id=50760208
-
-https://news.ycombinator.com/item?id=50759643
-
 https://huggingface.co/mradermacher/prelude-base-GGUF
 
-https://news.ycombinator.com/item?id=50749376
+https://github.com/OpenEuroLLM
 
-https://news.ycombinator.com/from?site=openeurollm.eu
-
-https://github.com/OpenEuroLLM/oellm-autoexp/
+https://github.com/OpenEuroLLM/training-data-collection
 
 ## First try:
 
