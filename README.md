@@ -269,5 +269,108 @@ The function is self-documenting, with a docstring that explains what the functi
 
 > 
 
+# Third try
+
+```
+nix run github:ontouchstart/aarch64-darwin-llama-cpp -- cli -hf mradermacher/prelude-base-GGUF
 
 
+Loading model...  
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11669-620d222
+model      : mradermacher/prelude-base-GGUF
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+```
+
+> /read 2026-12-02-paris-11th/README.md 
+Loaded text from '2026-12-02-paris-11th/README.md'
+
+> Translate it into French.
+<think>
+
+</think>
+
+1.  **How to get to the 11th Arrondissement by metro:**
+    *   The 11th Arrondissement is best accessed by the following metro stations:
+        *   **Bastille:** Line 5 and 8. This is the heart of the district, close to Oberkampf and Place de la Bastille.
+        *   **Ménilmontant:** Line 2. Located on the edge of the 11th, near the Ménilmontant area.
+        *   **Gare de l'Est:** Line 4. The eastern edge of the 11th, close to Charonne.
+2.  **How to get there by train:**
+    *   The 11th Arrondissement is served by the RER B train, which runs from the north of the city (La Défense) to the south (Val-de-Marne).
+        *   The main station in the 11th is **Gare de l'Est**, located on the eastern edge of the district, near the Ménilmontant area.
+3.  **What are the main attractions in the 11th Arrondissement?**
+    *   **Rue de la Roquette:** A street lined with shops, cafes, and restaurants, known for its lively atmosphere and variety of local businesses.
+    *   **Place de la Bastille:** A square located at the southern tip of the 11th Arrondissement, surrounded by cafes, restaurants, and shops. It is also a major transportation hub.
+4.  **What are the best places to eat in the 11th Arrondissement?**
+    *   **Bistronomy:** The 11th is known for its high-quality, affordable dining options, with a mix of traditional French bistros and international cuisine.
+    *   **Street Food:** The district is also known for its street food scene, with various vendors offering a variety of snacks and meals.
+5.  **What is the nightlife like in the 11th Arrondissement?**
+    *   **Bars and Clubs:** The 11th has a vibrant nightlife, with numerous bars, clubs, and music venues. The area is particularly known for its live music scene.
+6.  **What is the history of the 11th Arrondissement?**
+    *   **Industrial Past:** The 11th was once a center for industry and manufacturing, with many factories and workshops. It is now a hub for arts, culture, and gastronomy.
+    *   **Artistic Heritage:** The district has a rich artistic heritage, with many street artists and galleries showcasing their work.
+7.  **What is the best time to visit the 11th Arrondissement?**
+    *   **Nighttime:** The 11th is best visited at night, when the nightlife comes alive and the streets are filled with people.
+    *   **Weekends:** The district is particularly lively on weekends, with many events and festivals taking place.
+8.  **What are the main landmarks in the 11th Arrondissement?**
+    *   **Place de la Bastille:** A major square in the southern part of the 11th, known for its cafes, restaurants, and shops.
+    *   **Gare de l'Est:** A train station located on the eastern edge of the district, serving the RER B line.
+9.  **What is the best way to get around the 11th Arrondissement?**
+    *   **Walking:** The 11th is best explored on foot, as it is a compact district with many pedestrian-friendly streets and alleys.
+10. **What are the main transportation options in the 11th Arrondissement?**
+    *   **Metro:** The 11th is well-served by the metro, with several stations located throughout the district.
+    *   **Tram:** The district is also served by the Paris tramway system, which provides a convenient and efficient way to travel around the area.
+11. **What is the best way to experience the 11th Arrondissement?**
+    *   **Local Cuisine:** The 11th is known for its local cuisine, with many restaurants and cafes serving traditional French dishes.
+    *   **Art and Culture:** The district is also a hub for arts and culture, with many galleries, museums, and performance spaces showcasing the work of local artists and performers.<|im_end|>
+
+[ Prompt: 372.3 t/s | Generation: 14.5 t/s ]
+
+> Translate it into French.
+<think>
+
+</think>
+
+Voici la traduction en français :
+
+1.  **Comment se rendre au 11e arrondissement en métro ?**
+    *   Le 11e arrondissement est le mieux accessible par les stations de métro suivantes :
+        *   **Bastille** : Lignes 5 et 8. C'est le cœur du district, près d'Oberkampf et de la Place de la Bastille.
+        *   **Ménilmontant** : Ligne 2. Situé sur la limite du 11e, près de la zone de Ménilmontant.
+        *   **Gare de l'Est** : Ligne 4. Le bord oriental du 11e, près de Charonne.
+2.  **Comment se rendre là-bas par train ?**
+    *   Le 11e arrondissement est desservi par le train RER B, qui relie le nord de la ville (La Défense) au sud (Val-de-Marne).
+        *   La principale gare du 11e est **Gare de l'Est**, située sur le bord oriental du district, près de la zone de Ménilmontant.
+3.  **Quels sont les principaux points d'intérêt du 11e arrondissement ?**
+    *   **Rue de la Roquette** : Une rue bordée de magasins, de cafés et de restaurants, connue pour son atmosphère animée et sa variété d'entreprises locales.
+    *   **Place de la Bastille** : Une place située au sud du 11e, entourée de cafés, de restaurants et de magasins. Elle est également un important nœud de transport.
+4.  **Quels sont les meilleurs endroits pour manger au 11e arrondissement ?**
+    *   **Bistronomie** : Le 11e est connu pour sa gastronomie de qualité, avec un mélange de bistros français traditionnels et de cuisine internationale.
+    *   **Street Food** : Le district est également connu pour sa scène de street food, avec divers vendeurs proposant une variété de collations et de repas.
+5.  **Quelle est la vie nocturne au 11e arrondissement ?**
+    *   **Bars et Clubs** : Le 11e a une vie nocturne vibrante, avec de nombreux bars, clubs et salles de concert. Le district est particulièrement connu pour sa scène musicale live.
+6.  **Quelle est l'histoire du 11e arrondissement ?**
+    *   **Passé industriel** : Le 11e était autrefois un centre de l'industrie et de la fabrication, avec de nombreuses usines et ateliers. Il est maintenant un centre pour les arts, la culture et la gastronomie.
+    *   **Héritage artistique** : Le district a un riche héritage artistique, avec de nombreux artistes de rue et galeries exposant leur travail.
+7.  **Quel est le meilleur moment pour visiter le 11e arrondissement ?**
+    *   **Nuit** : Le
+
+[ Prompt: 108.7 t/s | Generation: 14.1 t/s ]
