@@ -10,8 +10,7 @@ https://github.com/OpenEuroLLM/training-data-collection
 
 https://github.com/OpenEuroLLM/training-data-collection/tree/main/baby
 
-![It seems that prelude is not a very powerful model. Explain why?](001)
-
+[It seems that prelude is not a very powerful model. Explain why?](001)
 
 
 ```
