@@ -10,6 +10,10 @@ https://github.com/OpenEuroLLM/training-data-collection
 
 https://github.com/OpenEuroLLM/training-data-collection/tree/main/baby
 
+![It seems that prelude is not a very powerful model. Explain why?](001)
+
+
+
 ```
 nix run github:ontouchstart/aarch64-darwin-llama-cpp -- cli -hf mradermacher/prelude-base-GGUF:f16
 
@@ -38,6 +42,8 @@ available commands:
 
 
 ```
+
+![ALP/README](ALP)
 
 > /read ALP/README.md
 Loaded text from 'ALP/README.md'
